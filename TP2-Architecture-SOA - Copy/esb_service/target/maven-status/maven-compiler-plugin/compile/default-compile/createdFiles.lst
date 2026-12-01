@@ -1,0 +1,8 @@
+com\example\esb_service\processors\ProductProcessor.class
+com\example\esb_service\dto\OrderDto.class
+com\example\esb_service\processors\ClientProcessor.class
+com\example\esb_service\dto\ClientDto.class
+com\example\esb_service\dto\ProductDto.class
+com\example\esb_service\processors\ValidationException.class
+com\example\esb_service\processors\OrderProcessor.class
+com\example\esb_service\routes\ProductRoute.class

@@ -1,0 +1,11 @@
+C:\Users\User\Downloads\les projects services\TP2-Architecture-SOA\esb_service\src\main\java\com\example\esb_service\dto\ClientDto.java
+C:\Users\User\Downloads\les projects services\TP2-Architecture-SOA\esb_service\src\main\java\com\example\esb_service\dto\OrderDto.java
+C:\Users\User\Downloads\les projects services\TP2-Architecture-SOA\esb_service\src\main\java\com\example\esb_service\dto\ProductDto.java
+C:\Users\User\Downloads\les projects services\TP2-Architecture-SOA\esb_service\src\main\java\com\example\esb_service\EsbServiceApplication.java
+C:\Users\User\Downloads\les projects services\TP2-Architecture-SOA\esb_service\src\main\java\com\example\esb_service\processors\ClientProcessor.java
+C:\Users\User\Downloads\les projects services\TP2-Architecture-SOA\esb_service\src\main\java\com\example\esb_service\processors\OrderProcessor.java
+C:\Users\User\Downloads\les projects services\TP2-Architecture-SOA\esb_service\src\main\java\com\example\esb_service\processors\ProductProcessor.java
+C:\Users\User\Downloads\les projects services\TP2-Architecture-SOA\esb_service\src\main\java\com\example\esb_service\processors\ValidationException.java
+C:\Users\User\Downloads\les projects services\TP2-Architecture-SOA\esb_service\src\main\java\com\example\esb_service\routes\ClientRoute.java
+C:\Users\User\Downloads\les projects services\TP2-Architecture-SOA\esb_service\src\main\java\com\example\esb_service\routes\OrderRoute.java
+C:\Users\User\Downloads\les projects services\TP2-Architecture-SOA\esb_service\src\main\java\com\example\esb_service\routes\ProductRoute.java
